@@ -1,6 +1,7 @@
 # Welcome to the Sustain OSS DEI Working Group wiki!
 
-### Note: Notes doc is [here](https://docs.google.com/document/d/1CszmRZbkQjzzQr34n0X7-mhVsA0t4tfMh-bWtrlOVu4/edit#heading=h.293h0anxdb0z).
+### Meeting Minutes can be found [here](https://docs.google.com/document/d/1CszmRZbkQjzzQr34n0X7-mhVsA0t4tfMh-bWtrlOVu4/edit#heading=h.293h0anxdb0z).
+
 ## Purpose
 * Understanding Diversity, Equity, and Inclusion and how it affects open source
 * Identify best practices for implementing DEI principles for projects and contributors.
